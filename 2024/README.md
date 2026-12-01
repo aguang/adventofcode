@@ -14,6 +14,7 @@ Learning Rust brand-new, have never written a single line in it before.
 | 3 | 2 | 21.59725ms |
 | 4 | 1 | 6.570916ms |
 | 4 | 2 | 5.352084ms |
+| 5 | 1 | 6.71475ms |
 
 ## Reflections
 
