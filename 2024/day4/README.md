@@ -1,3 +1,5 @@
+Completed 12/24/24.
+
 ## Things Learned
 
  * `isize` is signed integers, `usize` is unsigned. [Source](https://doc.rust-lang.org/reference/types/numeric.html#:~:text=The%20usize%20type%20is%20an,as%20the%20platform's%20pointer%20type.)
